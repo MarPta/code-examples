@@ -1,0 +1,14 @@
+### MacOS ###
+*.DS_Store
+.uploadfs_sha1
+
+### Python ###
+venv/
+
+### VS Code ###
+.vscode*/
+
+### Output ###
+*.pdf
+*.png
+*out.svg
