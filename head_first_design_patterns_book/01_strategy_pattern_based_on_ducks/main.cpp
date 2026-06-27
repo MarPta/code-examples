@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <memory>
 
 // Universal behavior function
 void Behave(const std::string& behavior) {

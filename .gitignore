@@ -11,4 +11,5 @@ venv/
 ### Output ###
 *.pdf
 *.png
+*.o
 *out.svg

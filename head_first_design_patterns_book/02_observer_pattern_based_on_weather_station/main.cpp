@@ -2,6 +2,7 @@
 #include <string>
 #include <vector>
 #include <format>
+#include <memory>
 
 // Universal display function
 void DisplayText(const std::string& text) {
